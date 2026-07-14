@@ -202,7 +202,6 @@ faers-drug-safety-sankey/
     └── crosstab.png
 ```
 
-The raw 35 MB FAERS file is **not committed** — download it from Kaggle.
 
 
 
