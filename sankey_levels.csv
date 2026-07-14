@@ -1,0 +1,163 @@
+Drug Class,Reaction,Outcome,Reports,Flow Type
+Atypical Antipsychotic,Gynaecomastia,Non-serious,3805,Adverse reaction
+Factor Xa Inhibitor,Gastrointestinal haemorrhage,Hospitalized,1632,Adverse reaction
+Factor Xa Inhibitor,Gastrointestinal haemorrhage,Fatal,1215,Adverse reaction
+Atypical Antipsychotic,Gynaecomastia,Other serious,1088,Adverse reaction
+Tumor Necrosis Factor Blocker,Drug ineffective,Non-serious,831,Therapeutic failure
+Kinase Inhibitor,Death,Fatal,478,Adverse reaction
+Atypical Antipsychotic,Off label use,Non-serious,460,Adverse reaction
+Kinase Inhibitor,Fatigue,Non-serious,303,Adverse reaction
+Tumor Necrosis Factor Blocker,Drug ineffective,Other serious,286,Therapeutic failure
+Tumor Necrosis Factor Blocker,Off label use,Non-serious,210,Adverse reaction
+Atypical Antipsychotic,Death,Fatal,201,Adverse reaction
+Tumor Necrosis Factor Blocker,Pneumonia,Other serious,193,Adverse reaction
+Tumor Necrosis Factor Blocker,Death,Fatal,152,Adverse reaction
+Tumor Necrosis Factor Blocker,Pneumonia,Hospitalized,150,Adverse reaction
+Kinase Inhibitor,Diarrhoea,Non-serious,140,Adverse reaction
+Atypical Antipsychotic,Off label use,Other serious,134,Adverse reaction
+Tumor Necrosis Factor Blocker,Fatigue,Non-serious,124,Adverse reaction
+Tumor Necrosis Factor Blocker,Off label use,Other serious,120,Adverse reaction
+CD20-directed Cytolytic Antibody,Fatigue,Non-serious,118,Adverse reaction
+Kinase Inhibitor,Pneumonia,Hospitalized,112,Adverse reaction
+Kinase Inhibitor,Off label use,Non-serious,107,Adverse reaction
+Kinase Inhibitor,Diarrhoea,Hospitalized,103,Adverse reaction
+CD20-directed Cytolytic Antibody,Death,Fatal,95,Adverse reaction
+CD20-directed Cytolytic Antibody,Pneumonia,Hospitalized,93,Adverse reaction
+Integrin Receptor Antagonist,Death,Fatal,91,Adverse reaction
+Atypical Antipsychotic,Drug ineffective,Non-serious,83,Therapeutic failure
+CD20-directed Cytolytic Antibody,Pneumonia,Other serious,70,Adverse reaction
+Tumor Necrosis Factor Blocker,Drug ineffective,Hospitalized,64,Therapeutic failure
+Tumor Necrosis Factor Blocker,Fatigue,Other serious,60,Adverse reaction
+Kinase Inhibitor,Fatigue,Hospitalized,58,Adverse reaction
+Factor Xa Inhibitor,Gastrointestinal haemorrhage,Other serious,57,Adverse reaction
+Factor Xa Inhibitor,Death,Fatal,56,Adverse reaction
+Integrin Receptor Antagonist,Pneumonia,Other serious,54,Adverse reaction
+CD20-directed Cytolytic Antibody,Fatigue,Hospitalized,53,Adverse reaction
+Integrin Receptor Antagonist,Pneumonia,Hospitalized,53,Adverse reaction
+Kinase Inhibitor,Fatigue,Other serious,53,Adverse reaction
+CD20-directed Cytolytic Antibody,Fatigue,Other serious,51,Adverse reaction
+Kinase Inhibitor,Pneumonia,Other serious,50,Adverse reaction
+Tumor Necrosis Factor Blocker,Off label use,Hospitalized,48,Adverse reaction
+Integrin Receptor Antagonist,Diarrhoea,Hospitalized,47,Adverse reaction
+Kinase Inhibitor,Diarrhoea,Other serious,45,Adverse reaction
+Atypical Antipsychotic,Gynaecomastia,Hospitalized,44,Adverse reaction
+Factor Xa Inhibitor,Off label use,Hospitalized,43,Adverse reaction
+Tumor Necrosis Factor Blocker,Diarrhoea,Non-serious,42,Adverse reaction
+Kinase Inhibitor,Pneumonia,Fatal,42,Adverse reaction
+Factor Xa Inhibitor,Off label use,Fatal,40,Adverse reaction
+Integrin Receptor Antagonist,Off label use,Hospitalized,36,Adverse reaction
+CD20-directed Cytolytic Antibody,Drug ineffective,Other serious,35,Therapeutic failure
+Atypical Antipsychotic,Off label use,Hospitalized,34,Adverse reaction
+Atypical Antipsychotic,Drug ineffective,Other serious,33,Therapeutic failure
+Tumor Necrosis Factor Blocker,Diarrhoea,Other serious,31,Adverse reaction
+Kinase Inhibitor,Diarrhoea,Fatal,31,Adverse reaction
+Factor Xa Inhibitor,Gastrointestinal haemorrhage,Life-threatening,31,Adverse reaction
+CD20-directed Cytolytic Antibody,Off label use,Hospitalized,30,Adverse reaction
+CD20-directed Cytolytic Antibody,Off label use,Other serious,30,Adverse reaction
+CD20-directed Cytolytic Antibody,Off label use,Non-serious,29,Adverse reaction
+Integrin Receptor Antagonist,Drug ineffective,Non-serious,29,Therapeutic failure
+Integrin Receptor Antagonist,Off label use,Non-serious,28,Adverse reaction
+Atypical Antipsychotic,Drug ineffective,Hospitalized,27,Therapeutic failure
+CD20-directed Cytolytic Antibody,Pneumonia,Fatal,26,Adverse reaction
+Integrin Receptor Antagonist,Off label use,Other serious,25,Adverse reaction
+Kinase Inhibitor,Off label use,Hospitalized,24,Adverse reaction
+Tumor Necrosis Factor Blocker,Diarrhoea,Hospitalized,23,Adverse reaction
+Integrin Receptor Antagonist,Diarrhoea,Other serious,21,Adverse reaction
+Tumor Necrosis Factor Blocker,Pneumonia,Fatal,21,Adverse reaction
+Kinase Inhibitor,Off label use,Other serious,21,Adverse reaction
+Tumor Necrosis Factor Blocker,Fatigue,Hospitalized,21,Adverse reaction
+Kinase Inhibitor,Off label use,Fatal,18,Adverse reaction
+Kinase Inhibitor,Fatigue,Fatal,17,Adverse reaction
+Factor Xa Inhibitor,Pneumonia,Fatal,17,Adverse reaction
+Atypical Antipsychotic,Fatigue,Non-serious,16,Adverse reaction
+Integrin Receptor Antagonist,Fatigue,Non-serious,16,Adverse reaction
+Kinase Inhibitor,Gastrointestinal haemorrhage,Hospitalized,15,Adverse reaction
+CD20-directed Cytolytic Antibody,Diarrhoea,Hospitalized,15,Adverse reaction
+Factor Xa Inhibitor,Drug ineffective,Hospitalized,14,Therapeutic failure
+Atypical Antipsychotic,Pneumonia,Hospitalized,13,Adverse reaction
+Integrin Receptor Antagonist,Drug ineffective,Hospitalized,12,Therapeutic failure
+Integrin Receptor Antagonist,Gastrointestinal haemorrhage,Hospitalized,12,Adverse reaction
+Factor Xa Inhibitor,Off label use,Non-serious,11,Adverse reaction
+Factor Xa Inhibitor,Off label use,Other serious,11,Adverse reaction
+CD20-directed Cytolytic Antibody,Drug ineffective,Non-serious,11,Therapeutic failure
+Atypical Antipsychotic,Pneumonia,Fatal,11,Adverse reaction
+Factor Xa Inhibitor,Pneumonia,Hospitalized,10,Adverse reaction
+Integrin Receptor Antagonist,Fatigue,Hospitalized,10,Adverse reaction
+CD20-directed Cytolytic Antibody,Off label use,Fatal,9,Adverse reaction
+CD20-directed Cytolytic Antibody,Diarrhoea,Other serious,9,Adverse reaction
+Kinase Inhibitor,Drug ineffective,Non-serious,8,Therapeutic failure
+Kinase Inhibitor,Gastrointestinal haemorrhage,Fatal,8,Adverse reaction
+Atypical Antipsychotic,Diarrhoea,Non-serious,8,Adverse reaction
+Integrin Receptor Antagonist,Pneumonia,Fatal,8,Adverse reaction
+Factor Xa Inhibitor,Fatigue,Hospitalized,8,Adverse reaction
+CD20-directed Cytolytic Antibody,Drug ineffective,Hospitalized,7,Therapeutic failure
+CD20-directed Cytolytic Antibody,Diarrhoea,Non-serious,7,Adverse reaction
+Tumor Necrosis Factor Blocker,Gastrointestinal haemorrhage,Hospitalized,7,Adverse reaction
+Integrin Receptor Antagonist,Diarrhoea,Non-serious,7,Adverse reaction
+Integrin Receptor Antagonist,Fatigue,Other serious,7,Adverse reaction
+Integrin Receptor Antagonist,Drug ineffective,Other serious,7,Therapeutic failure
+Atypical Antipsychotic,Fatigue,Other serious,6,Adverse reaction
+Kinase Inhibitor,Drug ineffective,Hospitalized,6,Therapeutic failure
+Kinase Inhibitor,Drug ineffective,Other serious,6,Therapeutic failure
+Tumor Necrosis Factor Blocker,Gastrointestinal haemorrhage,Other serious,6,Adverse reaction
+Factor Xa Inhibitor,Drug ineffective,Other serious,5,Therapeutic failure
+Tumor Necrosis Factor Blocker,Drug ineffective,Life-threatening,5,Therapeutic failure
+Atypical Antipsychotic,Diarrhoea,Fatal,4,Adverse reaction
+CD20-directed Cytolytic Antibody,Pneumonia,Life-threatening,4,Adverse reaction
+CD20-directed Cytolytic Antibody,Pneumonia,Non-serious,4,Adverse reaction
+Tumor Necrosis Factor Blocker,Pneumonia,Non-serious,4,Adverse reaction
+Tumor Necrosis Factor Blocker,Off label use,Life-threatening,4,Adverse reaction
+Kinase Inhibitor,Diarrhoea,Life-threatening,4,Adverse reaction
+CD20-directed Cytolytic Antibody,Off label use,Life-threatening,4,Adverse reaction
+Factor Xa Inhibitor,Diarrhoea,Hospitalized,4,Adverse reaction
+Factor Xa Inhibitor,Drug ineffective,Fatal,4,Therapeutic failure
+Kinase Inhibitor,Pneumonia,Life-threatening,4,Adverse reaction
+CD20-directed Cytolytic Antibody,Diarrhoea,Fatal,3,Adverse reaction
+Factor Xa Inhibitor,Fatigue,Non-serious,3,Adverse reaction
+CD20-directed Cytolytic Antibody,Drug ineffective,Fatal,3,Therapeutic failure
+Tumor Necrosis Factor Blocker,Pneumonia,Life-threatening,3,Adverse reaction
+Kinase Inhibitor,Gastrointestinal haemorrhage,Other serious,3,Adverse reaction
+Factor Xa Inhibitor,Fatigue,Other serious,3,Adverse reaction
+Atypical Antipsychotic,Gynaecomastia,Fatal,3,Adverse reaction
+Atypical Antipsychotic,Fatigue,Hospitalized,3,Adverse reaction
+CD20-directed Cytolytic Antibody,Gastrointestinal haemorrhage,Fatal,3,Adverse reaction
+Atypical Antipsychotic,Off label use,Life-threatening,3,Adverse reaction
+Atypical Antipsychotic,Pneumonia,Life-threatening,3,Adverse reaction
+Atypical Antipsychotic,Diarrhoea,Other serious,2,Adverse reaction
+Atypical Antipsychotic,Drug ineffective,Life-threatening,2,Therapeutic failure
+Atypical Antipsychotic,Fatigue,Life-threatening,2,Adverse reaction
+Integrin Receptor Antagonist,Pneumonia,Life-threatening,2,Adverse reaction
+Atypical Antipsychotic,Pneumonia,Other serious,2,Adverse reaction
+Atypical Antipsychotic,Off label use,Fatal,2,Adverse reaction
+Tumor Necrosis Factor Blocker,Drug ineffective,Fatal,2,Therapeutic failure
+Integrin Receptor Antagonist,Gastrointestinal haemorrhage,Other serious,2,Adverse reaction
+Integrin Receptor Antagonist,Diarrhoea,Fatal,2,Adverse reaction
+CD20-directed Cytolytic Antibody,Gastrointestinal haemorrhage,Hospitalized,2,Adverse reaction
+CD20-directed Cytolytic Antibody,Fatigue,Life-threatening,2,Adverse reaction
+Kinase Inhibitor,Drug ineffective,Fatal,2,Therapeutic failure
+Tumor Necrosis Factor Blocker,Diarrhoea,Fatal,2,Adverse reaction
+Tumor Necrosis Factor Blocker,Off label use,Fatal,2,Adverse reaction
+Atypical Antipsychotic,Drug ineffective,Fatal,1,Therapeutic failure
+Atypical Antipsychotic,Fatigue,Fatal,1,Adverse reaction
+Atypical Antipsychotic,Diarrhoea,Life-threatening,1,Adverse reaction
+Atypical Antipsychotic,Diarrhoea,Hospitalized,1,Adverse reaction
+Atypical Antipsychotic,Gastrointestinal haemorrhage,Hospitalized,1,Adverse reaction
+Atypical Antipsychotic,Gastrointestinal haemorrhage,Other serious,1,Adverse reaction
+CD20-directed Cytolytic Antibody,Diarrhoea,Life-threatening,1,Adverse reaction
+CD20-directed Cytolytic Antibody,Drug ineffective,Life-threatening,1,Therapeutic failure
+Integrin Receptor Antagonist,Drug ineffective,Fatal,1,Therapeutic failure
+Factor Xa Inhibitor,Drug ineffective,Life-threatening,1,Therapeutic failure
+Factor Xa Inhibitor,Fatigue,Fatal,1,Adverse reaction
+Factor Xa Inhibitor,Off label use,Life-threatening,1,Adverse reaction
+Factor Xa Inhibitor,Drug ineffective,Non-serious,1,Therapeutic failure
+CD20-directed Cytolytic Antibody,Fatigue,Fatal,1,Adverse reaction
+Factor Xa Inhibitor,Diarrhoea,Other serious,1,Adverse reaction
+Factor Xa Inhibitor,Diarrhoea,Non-serious,1,Adverse reaction
+CD20-directed Cytolytic Antibody,Gastrointestinal haemorrhage,Other serious,1,Adverse reaction
+Kinase Inhibitor,Fatigue,Life-threatening,1,Adverse reaction
+Integrin Receptor Antagonist,Pneumonia,Non-serious,1,Adverse reaction
+Integrin Receptor Antagonist,Off label use,Fatal,1,Adverse reaction
+Tumor Necrosis Factor Blocker,Fatigue,Fatal,1,Adverse reaction
+Kinase Inhibitor,Pneumonia,Non-serious,1,Adverse reaction
+Tumor Necrosis Factor Blocker,Gynaecomastia,Non-serious,1,Adverse reaction
+Tumor Necrosis Factor Blocker,Fatigue,Life-threatening,1,Adverse reaction
