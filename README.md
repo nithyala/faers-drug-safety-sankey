@@ -2,7 +2,8 @@
 
 **A Sankey analysis of 528,000 FDA adverse event reports**
 
-![Dashboard](images/dashboard.png)
+<img width="1246" height="769" alt="Dashboard" src="https://github.com/user-attachments/assets/fc2b053a-ab19-4aac-b282-573bc7474976" />
+
 
 🔗 **[Explore the interactive chart on Tableau Public →](YOUR-TABLEAU-LINK)**
 
@@ -88,8 +89,6 @@ Fatal → else Life-threatening → else Hospitalized
 
 ### Drug classes — volume runs against lethality
 
-![Crosstab](images/crosstab.png)
-
 | Drug class | Reports | Share | Fatal | Hospitalised | Other serious | Non-serious |
 |---|---|---|---|---|---|---|
 | Atypical antipsychotic | 5,943 | **49.3%** | **3.7%** | 2.0% | 21.2% | 73.2% |
@@ -157,35 +156,12 @@ This is the validation step. A method that recovers what's already known is a me
 **4. The file is a stratified sample, not a census.** All 44 quarters contain **exactly 12,000 rows**. Standard deviation: zero. Real FAERS volume has grown substantially since 2015. Any chart of reports over time would be a flat line *by construction* — a picture of the sampling rule wearing a finding's clothes. All temporal analysis excluded.
 
 ---
+I took the top 4 drug classes and 6 HAND-PICKED reactions, because the mild ones are the common ones. Ranking by volume deletes the dangerous ones.
+Final chart: 12,057 reports.
 
-## Method note: how a filter deleted a finding
+MY CONCLUSION 
+Volume and severity run in opposite directions.Because the most-reported reaction is almost never dangerous. The dangerous ones are rare, which is exactly what makes them dangerous.
 
-While iterating, I filtered reactions to the **top N by volume** to reduce clutter. Reasonable — except volume and severity are inversely related here, so the most-reported reactions are the mild ones.
-
-The filter removed **gastrointestinal haemorrhage** — the source of 53.8% of all deaths in the chart — and 72% of reports along with it. The Fatal block collapsed to a sliver. I had produced a cleaner chart about a drug safety database that no longer contained any drug safety.
-
-**Resolution:** replaced volume-ranked filtering with a hand-curated selection, chosen for what each reaction demonstrates rather than how often it occurs. I now verify after every filter change that the known safety signals survive.
-
----
-
-## Design decisions
-
-**Colour is a scarce resource.** Three levels, but only Outcome has an inherent good-to-bad ordering. So only Outcome carries a loaded palette (crimson → orange → grey); drug class and reaction stay muted. An earlier version applied a red/amber/green palette across all levels, which coloured "gastrointestinal haemorrhage" green and "gynaecomastia" red — attractive, and precisely backwards.
-
-**Non-serious is the palest block on the chart.** It's the largest category (45.8%) and it means nothing bad happened. It should recede, not glow. This single choice is what makes the volume-vs-severity inversion visible at a glance.
-
----
-
-## ⚠️ The caveat that governs everything
-
-**FAERS is voluntary and unverified.** A report does **not** establish that the drug caused the reaction.
-
-- Sick patients take more drugs *and* experience more adverse events — that alone produces correlation without causation.
-- Reporting rates are shaped by media attention, litigation, and time on market.
-- **Kinase inhibitors treat cancer.** High mortality among cancer patients is expected regardless of the drug.
-- The 60.8% figure is **conditional on the six reactions selected**. Across all reactions in the file it's 35.9%. The curation amplifies severity, by design — reactions were chosen for clinical relevance, not frequency.
-
-**This analysis identifies where to look. It does not identify why.** These are signals worth investigating, not conclusions.
 
 ---
 
@@ -228,13 +204,7 @@ faers-drug-safety-sankey/
 
 The raw 35 MB FAERS file is **not committed** — download it from Kaggle.
 
----
 
-## What I'd do next
-
-- **Disproportionality analysis** — PRR and ROR per drug–reaction pair, to move from raw counts to statistical signal detection. That's what pharmacovigilance teams actually use.
-- **Denominators** — report counts mean little without prescription volume. A drug prescribed 10 million times generates more reports than one prescribed 10,000 times, regardless of safety.
-- **A second Sankey by indication** — the same data from the patient's side: *people treated for rheumatoid arthritis → what went wrong → how it ended.*
 
 ---
 
